@@ -3,7 +3,7 @@ console.log(usersContainer);
 
 async function getAllUsers() {
   try {
-    let resp = await fetch("http://localhost:5000/users");
+    let resp = await fetch("https://js-project-crud.onrender.com/users");
     let data = await resp.json();
     // console.log(data);
     displayUsers(data);
@@ -34,7 +34,7 @@ function displayUsers(users) {
 
 async function deleteUser(id) {
   // console.log("Delete this user", id);
-  await fetch(`http://localhost:5000/users/${id}`, {
+  await fetch(`https://js-project-crud.onrender.com/users/${id}`, {
     method: "DELETE",
   });
   alert("User Deleted");

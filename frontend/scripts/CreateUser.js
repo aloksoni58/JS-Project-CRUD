@@ -21,7 +21,7 @@ registerForm.addEventListener("submit", async (e) => {
 
   //! SEND NEWUSER TO DATABASE
   //use of fetch - get data from backend but here we use for send data
-  await fetch("http://localhost:5000/users", {
+  await fetch("https://js-project-crud.onrender.com", {
     method: "POST",
     body: JSON.stringify(newUser),
     headers : {
