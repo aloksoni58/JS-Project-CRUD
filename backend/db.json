@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "fullname": "Jane Doe",
+      "email": "jane@gmail.com",
+      "password": "123654",
+      "id": 3
+    },
+    {
+      "fullname": "Yogesh",
+      "email": "ug@gmail.com",
+      "password": "564546",
+      "id": 4
+    },
+    {
+      "fullname": "kishan",
+      "email": "kishan@gmail.com",
+      "password": "5465465",
+      "id": 5
+    },
+    {
+      "fullname": "abcd",
+      "email": "abcd@gmail.com",
+      "password": "45453456465",
+      "id": 6
+    }
+  ]
+}
