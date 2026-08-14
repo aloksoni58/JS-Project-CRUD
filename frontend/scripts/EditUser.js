@@ -10,7 +10,7 @@ let id = params.get("id");
 //bring the data of selected user for edit
 async function getEditUser() {
   // console.log(window.location.search);
-  let resp = await fetch(`http://localhost:5000/users/${id}`);
+  let resp = await fetch(`https://js-project-crud.onrender.com/users/${id}`);
   let data = await resp.json();
   console.log(data);
 
