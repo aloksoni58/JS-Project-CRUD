@@ -25,7 +25,7 @@ function displayUsers(users) {
         <h3>${fullname}</h3>
         <p>${email}</p>
         <button class='edit-btn' onclick='editUser(${id})'>Edit</button>
-        <button class='edit-btn' onclick='deleteUser(${id})'>Delete</button>
+        <button class='delete-btn' onclick='deleteUser(${id})'>Delete</button>
         `;
 
     usersContainer.append(userDiv);
@@ -44,3 +44,4 @@ function editUser(id) {
   console.log(id);
   window.location.href = `EditUser.html?id=${id}`;
 }
+
