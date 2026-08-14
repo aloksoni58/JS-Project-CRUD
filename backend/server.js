@@ -13,7 +13,7 @@ const port = process.env.PORT || 5000;
 // Enable CORS
 server.use(
   cors({
-    origin: "*",
+    origin: "https://js-project-crud.vercel.app/",
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"],
   }),
